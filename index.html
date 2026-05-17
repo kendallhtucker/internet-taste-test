@@ -547,7 +547,10 @@ inspo: https://www.webdesignmuseum.org/web-design-in-the-90s/space-jam-1996
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
+      /* `safe center` keeps the module visually centered when it fits, but
+         falls back to top-align when the embed expands past the viewport so
+         the user can scroll back up. */
+      justify-content: safe center;
     }
     .subpage-inner {
       max-width: 800px;
